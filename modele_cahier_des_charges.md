@@ -309,6 +309,7 @@
 | *[Terme]* | *[Définition]* |
 
 ---
+pour le glossaire on doit respecter la norme i32
 
 ## 10. Annexes
 
